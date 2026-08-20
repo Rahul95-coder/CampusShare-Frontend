@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <!-- Shield Badge Background -->
+  <rect x="10" y="10" width="80" height="80" rx="24" fill="url(#logoGrad)" filter="url(#glow)" />
+  <!-- Lightning Icon -->
+  <path d="M54 22 L32 52 H48 L44 78 L68 46 H52 Z" fill="#ffffff" />
+</svg>
